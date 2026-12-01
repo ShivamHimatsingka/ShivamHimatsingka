@@ -38,10 +38,12 @@
 
 ## 🛠 What I Build With
 
-- **Apple / Systems:** Swift, AppKit, SwiftUI, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreGraphics, IOKit / SMC, launchd
+- **Apple / systems:** Swift, AppKit, SwiftUI, Metal, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreMIDI, IOKit / SMC, launchd
+- **Audio & DSP:** C++20 and JUCE, AU / VST3 hosting, FFT and sweep deconvolution, room acoustics, MIDI / MPE, Network MIDI
+- **Web & graphics:** JavaScript (ES modules, no build step), WebGL2, GLSL, Stockfish WASM, Firebase, offline PWAs
 - **Cross-platform & networking:** Kotlin (Jetpack Compose), .NET 8 / C#, Bluetooth LE, AWDL / Wi-Fi Direct, TLS
-- **Graphics & audio:** WebGL2, GLSL, Metal, Stockfish WASM, JUCE (C++20), FFT-based audio analysis, room acoustics DSP, MIDI
-- **Embedded & scientific:** C++ (Arduino / ATmega32U4), SQLite, Python (NumPy, SymPy, PySide6), plain HTML/CSS/JS
+- **Data & formats:** SQLite, Microsoft Access files via Jackcess, reverse-engineered DAW project formats
+- **Embedded & scientific:** C++ (Arduino / ATmega32U4), Python (NumPy, SymPy, PySide6)
 
 ---
 
