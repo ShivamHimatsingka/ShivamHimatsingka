@@ -31,19 +31,20 @@
 | **[AccessMac](https://github.com/ShivamHimatsingka/AccessMac)** | Native macOS alternative to Microsoft Access that works directly on `.accdb` / `.mdb` files, offline. | Swift, SwiftUI/AppKit, SQLite. Table, query, form, report and macro designers, relationships with real foreign keys, Access files read and written through Jackcess. |
 | **[Meterbar](https://github.com/ShivamHimatsingka/Meterbar)** | macOS menu bar system monitor: CPU, GPU, RAM, SMC temps, disk, network, battery. | **~12 MB RAM**, **0.3% CPU**, a 0.4 MB single-file Swift/AppKit binary. |
 | **[FiveK](https://github.com/ShivamHimatsingka/FiveK)** | Turns a 27" 5K iMac into a wireless extended display at its **maximum 5K resolution** (5120×2880). No third-party streaming apps. | Hardware HEVC (`ScreenCaptureKit` + `VideoToolbox`), **zero idle overhead** via `launchd` socket activation, 120 Hz cursor, selectable resolution and optional 4:4:4 colour. |
-| **[MIDI Footcontroller](https://github.com/ShivamHimatsingka/MIDI_Footcontroller_Arduino_ProMicro)** | Driver-free 8-button USB MIDI foot controller for guitar rigs and DAWs. | Class-compliant USB MIDI on **ATmega32U4** with hardware debounce and configurable PC/CC messages. |
+| **[KeyLight](https://github.com/ShivamHimatsingka/KeyLight)** | Controls a MacBook's keyboard backlight with ⌘F1 / ⌘F2, replacing a Karabiner-Elements setup. | ~50 KB plain-C launchd agent, ~2.5 MB RAM and 0% CPU at rest, native brightness HUD, hold-to-repeat. |
+| **[MIDI Footcontroller](https://github.com/ShivamHimatsingka/MIDI_Footcontroller_Arduino_ProMicro)** ([configurator](https://shivamhimatsingka.github.io/MIDI_Footcontroller_Arduino_ProMicro/)) | Driver-free 8-button USB MIDI foot controller for guitar rigs and DAWs, set up from a browser. | Class-compliant USB MIDI on **ATmega32U4**, Web MIDI configurator with live monitor, 8 modes per switch (PC, CC, Note), settings saved to EEPROM. |
 | **[Graphical Calculator](https://github.com/ShivamHimatsingka/Graphical-Calculator)** ([live](https://shivamhimatsingka.github.io/Graphical-Calculator/)) | Desmos-style graphing calculator with an **offline AI**: ask a question or word problem and get an editable graph, with no internet or API key. Runs in the browser and as a native Mac app. | 2D and 3D graphing, complex domain colouring, geometry and matrix modes, regression. The Mac app bundles **llama.cpp** and a built-in model manager; every result is checked by the calculator's own engine. Swift/SwiftUI + plain HTML/CSS/JS. |
 
 ---
 
 ## 🛠 What I Build With
 
-- **Apple / systems:** Swift, AppKit, SwiftUI, Metal, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreMIDI, IOKit / SMC, launchd
+- **Apple / systems:** Swift, AppKit, SwiftUI, Metal, ScreenCaptureKit, VideoToolbox, Core Audio (HAL drivers, Process Taps), Accelerate, CoreMIDI, IOKit / SMC, launchd agents in plain C
 - **Audio & DSP:** C++20 and JUCE, AU / VST3 hosting, FFT and sweep deconvolution, room acoustics, MIDI / MPE, Network MIDI
 - **Web & graphics:** JavaScript (ES modules, no build step), WebGL2, GLSL, Stockfish WASM, Firebase, offline PWAs
 - **Cross-platform & networking:** Kotlin (Jetpack Compose), .NET 8 / C#, Bluetooth LE, AWDL / Wi-Fi Direct, TLS
 - **Data & formats:** SQLite, Microsoft Access files via Jackcess, reverse-engineered DAW project formats
-- **Embedded & scientific:** C++ (Arduino / ATmega32U4), Python (NumPy, SymPy, PySide6)
+- **Embedded & scientific:** C++ (Arduino / ATmega32U4), Web MIDI, Python (NumPy, SymPy, PySide6)
 
 ---
 
